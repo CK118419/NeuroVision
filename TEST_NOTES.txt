@@ -1,0 +1,7 @@
+Development verification:
+- JavaScript syntax checks passed for app.js, enhance.js, hog.js and runtime-loader.js.
+- All literal JS element IDs exist in HTML; no duplicate HTML IDs.
+- 128 supplied HOG reference vectors matched exactly (max absolute difference 0).
+- All three projection files have the expected row counts (3000/3000/10000) and align with the saved assignment array lengths.
+- Chromium DOM smoke test using injected local asset transport (not HTTP navigation): homepage rendered nine actual MNIST samples, random sample button worked, cluster gallery and Raw+GMM configuration changed, PCA map rendered, six macro F1 bars rendered, no page errors during the smoke test. Runtime was not loaded for this test. Final small preview and upload polarity adjustments syntax-checked only.
+- Browser navigation to localhost blocked by environment policy; CDN DNS failed. End-to-end ONNX browser inference, image upload/touch, actual HTTP deployment and offline runtime installation remain to be tested on the exhibition machine.

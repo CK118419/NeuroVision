@@ -1,0 +1,17 @@
+# Research notebook dependencies; Colab supplies torch/torchvision.
+# Match saved model versions before loading checkpoints.
+scikit-learn==1.6.1
+scikit-image==0.25.2
+numpy
+pandas
+matplotlib
+seaborn
+torch
+torchvision
+joblib
+umap-learn
+threadpoolctl
+skl2onnx
+onnx
+onnxruntime
+ipython

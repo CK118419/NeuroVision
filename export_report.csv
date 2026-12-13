@@ -1,0 +1,8 @@
+id,feature,file,input_shape,status,input_name,output_names,output_kind,agreement,bytes,github_warning
+CNN-03,Raw image,models/CNN-03.onnx,"[1, 28, 28]",verified,input,['logits'],logits,1.0,1688671,
+MLP-06,Raw,models/MLP-06.onnx,[784],verified,input,['logits'],logits,1.0,941563,
+LR-HOG,HOG,models/LR-HOG.onnx,[1296],verified,input,"['label', 'probabilities']",label_first,1.0,65328,
+SVM-03,HOG,models/SVM-03.onnx,[1296],verified,input,"['label', 'probabilities']",label_first,1.0,61285432,
+RF-03,HOG,models/RF-03.onnx,[1296],verified,input,"['label', 'probabilities']",label_first,1.0,64907147,
+KNN-03,HOG,models/KNN-03.onnx,[1296],mismatch,input,"['label', 'probabilities']",label_first,0.9921875,259255382,File exceeds GitHub normal file limit; split or use alternate deployment.
+KM-14,HOG,models/KM-14.onnx,[1296],verified,input,"['label', 'scores']",label_first,1.0,52506,

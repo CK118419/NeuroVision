@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "subset_size": 3000,
+  "K": 10,
+  "threads": 2,
+  "sklearn": "1.6.1",
+  "python": "3.13.18",
+  "subset_protocol": "Independent fit_predict on each split; not held-out prediction",
+  "config_selection": "Training subset silhouette only; GMM must converge",
+  "full_kmeans_protocol": "Frozen train-fitted models selected by prior validation ARI; external metrics on 10000 test images; internal metrics on fixed 3000 test subset",
+  "timing": "Subset fit plus assignment; excludes feature extraction and metric computation",
+  "caveats": "Internal metrics across feature spaces are not directly equivalent; one seed; no DBSCAN; GMM nonconvergence flagged; no test-based retuning"
+}

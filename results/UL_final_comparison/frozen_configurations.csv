@@ -1,0 +1,10 @@
+Feature,Algorithm,Config
+Raw,K-Means,k-means++
+Raw,Hierarchical,average
+Raw,GMM,spherical
+PCA-50,K-Means,k-means++
+PCA-50,Hierarchical,ward
+PCA-50,GMM,full
+HOG,K-Means,k-means++
+HOG,Hierarchical,ward
+HOG,GMM,spherical

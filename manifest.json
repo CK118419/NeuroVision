@@ -1,0 +1,156 @@
+{
+  "versions": {
+    "sklearn": "1.6.1",
+    "skimage": "0.25.2",
+    "torch": "2.14.1+cpu",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0"
+  },
+  "reference_count": 128,
+  "models": [
+    {
+      "id": "CNN-03",
+      "feature": "Raw image",
+      "file": "models/CNN-03.onnx",
+      "input_shape": [
+        1,
+        28,
+        28
+      ],
+      "status": "verified",
+      "input_name": "input",
+      "output_names": [
+        "logits"
+      ],
+      "output_kind": "logits",
+      "agreement": 1.0,
+      "bytes": 1688671,
+      "packaged": true
+    },
+    {
+      "id": "MLP-06",
+      "feature": "Raw",
+      "file": "models/MLP-06.onnx",
+      "input_shape": [
+        784
+      ],
+      "status": "verified",
+      "input_name": "input",
+      "output_names": [
+        "logits"
+      ],
+      "output_kind": "logits",
+      "agreement": 1.0,
+      "bytes": 941563,
+      "packaged": true
+    },
+    {
+      "id": "LR-HOG",
+      "feature": "HOG",
+      "file": "models/LR-HOG.onnx",
+      "input_shape": [
+        1296
+      ],
+      "status": "verified",
+      "input_name": "input",
+      "output_names": [
+        "label",
+        "probabilities"
+      ],
+      "output_kind": "label_first",
+      "agreement": 1.0,
+      "bytes": 65328,
+      "packaged": true
+    },
+    {
+      "id": "SVM-03",
+      "feature": "HOG",
+      "file": "models/SVM-03.onnx",
+      "input_shape": [
+        1296
+      ],
+      "status": "verified",
+      "input_name": "input",
+      "output_names": [
+        "label",
+        "probabilities"
+      ],
+      "output_kind": "label_first",
+      "agreement": 1.0,
+      "bytes": 61285432,
+      "packaged": true
+    },
+    {
+      "id": "RF-03",
+      "feature": "HOG",
+      "file": "models/RF-03.onnx",
+      "input_shape": [
+        1296
+      ],
+      "status": "verified",
+      "input_name": "input",
+      "output_names": [
+        "label",
+        "probabilities"
+      ],
+      "output_kind": "label_first",
+      "agreement": 1.0,
+      "bytes": 64907147,
+      "packaged": true
+    },
+    {
+      "id": "KNN-03",
+      "feature": "HOG",
+      "file": "models/KNN-03.onnx",
+      "input_shape": [
+        1296
+      ],
+      "status": "mismatch",
+      "input_name": "input",
+      "output_names": [
+        "label",
+        "probabilities"
+      ],
+      "output_kind": "label_first",
+      "agreement": 0.9921875,
+      "bytes": 259255382,
+      "github_warning": "File exceeds GitHub normal file limit; split or use alternate deployment.",
+      "packaged": false
+    },
+    {
+      "id": "KM-14",
+      "feature": "HOG",
+      "file": "models/KM-14.onnx",
+      "input_shape": [
+        1296
+      ],
+      "status": "verified",
+      "input_name": "input",
+      "output_names": [
+        "label",
+        "scores"
+      ],
+      "output_kind": "label_first",
+      "agreement": 1.0,
+      "bytes": 52506,
+      "packaged": true
+    }
+  ],
+  "preprocessing": {
+    "raw": "28x28 grayscale, white strokes on black, float32 /255",
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        4,
+        4
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys",
+      "transform_sqrt": false,
+      "feature_vector": true
+    }
+  }
+}
